@@ -1,0 +1,113 @@
+*{
+    box-sizing: border-box;
+    font-family: Arial, Verdana, sans-serif;
+    color: beige;
+    font-size: 10pt;
+    margin: 0px;
+    padding: 0px;
+}
+
+body{
+    background-image: url('design/teglafal.jpg');
+}
+
+#fotartalom{
+    /*szélesség*/
+    width: 80%;
+    /*maximum szélesség*/
+    max-width: 1000px;
+    background-color: #333333;
+    margin-right: auto;
+    margin-left: auto;
+    margin-top: 10px;
+}
+header{
+    background-image: url(design/beer-new_401732638.jpg);
+    height: 300px;
+    background-size: cover;
+}
+
+nav{
+    display: grid;
+    grid-template-columns: 95px 95px 95px;
+    justify-content: start;
+    justify-items: center;
+    border: 2px gray solid;
+}
+nav a{
+    color: red;
+    text-decoration: none;
+    padding: 5px;/*belső margó*/
+    margin: 2px;/*külső margó*/
+    border: 2px gray solid;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+main{
+    border: solid 2px gray;
+    background-color: black;
+}
+
+a:link{
+    /*sosem jártam itt nem katitntottam rá*/
+    color: red;
+}
+/*a:visited{
+    látogatott más egyszer rákattintottak
+    color: purple;
+}*/
+
+/*a:active{
+    éppen most kattintom a hivatkozás
+    color: black;
+}*/
+
+a:hover{
+    /*ráhúzzom az egeret*/
+    color: white;
+    background-color: goldenrod;
+}
+
+p{
+    text-align: justify;
+    font-size: 10px;
+}
+
+h3{
+    font-size: 15px;
+}
+
+li{
+    list-style-position: inside;
+    list-style-type: square;
+}
+
+footer{
+    p{
+        background-color: gray;
+        text-align: center;
+        color: black;
+        font-weight: bold;
+        font-size: 10px;
+    }
+}
+
+#lany, #lista{
+    display: none;
+}
+
+/*Mobilos nézet*/
+@media only screen and (width-max: 600px){
+    nav, nav a{
+        display: block;
+        border: 2px;
+    }
+    table, tr, td, th{
+        display: none;
+    }
+
+    #lany, #lista{
+    display: block;
+    }
+}
